@@ -12,7 +12,6 @@
   * Is it really necessary to do it with blockchain technology?
   * How to persuade business leaders to assess the potential of Diode blockchain for their businesses?
   * How are we different from other existing blockchain protocols in the Web3 ecosystem?
-  * What are some of the possible applications for small-scale agriculture projects?
   * Would it be something that runs on the router or on the person’s computer in the future?
   * How can Diode compete with IOTA?
 * Technology
@@ -26,6 +25,8 @@
   * If you can https/ssh Pi through the local network, why do you need Diode network?
   * Why did you want to design edgeRPC? Why not gRPC or JsonRPC?
   * Did you experience any “inconsistency issues” when using OpenSSL?
+  * How are you guys using websocket?
+  * If you are using OpenSSL, does it mean you are using a CGo compiler?
 
 # General Questions
 ## What is Diode?
@@ -61,9 +62,11 @@ Diode is a new decentralized Internet for connected devices, also known as the W
 - As an independent journalist or a free speech activist, you can broadcast your video streams through the Web3 uninterruptible to your audience no matter what country on the planet.
 
 ## What are some of the interesting applications that can be created on Diode?
-You can build all kinds of Web3 applications on Diode. Here are some examples:
+You can build all kinds of Web3 applications on Diode. Take agriculture projects for example. There are lots of things you can do with agriculture. The most straightforward application would be monitoring connected devices over the Diode network. So, if you setup greenhouse monitoring on your Pi, then you can use the Diode network to monitor and control your device securely anywhere in the world. You can even use the Diode gateway at “yourname” .diode.link to showcase your solution to everybody, without needing a server.
 
-- Decentralized IoT services such as video cameras that can stream or broadcast video data without the need for a central server.
+Here are more examples for inspiration:
+
+- Decentralized IoT services such as video cameras that can stream or broadcast video data without the need for centralized servers.
 - Server-less IoT fleets that would not have any administrators that can spy on the IoT devices, but they would only be managed by transparent and auditable smart contracts.
 - Decentralized messaging apps that can send messages, data and tokens, and can’t be stopped.
 - Uncensorable websites that live in the Diode network and are always reachable anywhere.
@@ -84,8 +87,7 @@ We are seeing a number of players in the ecosystem doing some great work develop
 
 The difference is, for instance, IPFS only works with pre-hashed files, so live-streaming and web conferencing for example, would not work. Diode, on the other hand, is a general network layer. It is designed to work for all kind of network applications.
 
-## What are some of the possible applications for small-scale agriculture projects?
-There are lots of things you can do with agriculture. The most straightforward application would be monitoring connected devices over the Diode Network. So, if you setup greenhouse monitoring on your Pi, then you can use the Diode Network to monitor and control your device securely anywhere in the world. You can even use the Diode gateway at “yourname” .diode.link to showcase your solution to everybody, without needing a server.
+
 
 ## Would it be something that runs on the router or on the person’s computer in the future?
 Absolutely, it could be routers in the future. In fact, that is one of our use cases that we are currently developing.
