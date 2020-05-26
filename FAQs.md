@@ -4,7 +4,7 @@
 * [General Questions](https://github.com/diodechain/wiki/wiki/FAQs#general-questions)
   * [What is Diode?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-diode)
   * [Where did the name “Diode” come from?](https://github.com/diodechain/wiki/wiki/FAQs#where-did-the-name-diode-come-from)
-  * What is a fleet contract?
+  * [What is a fleet contract?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-a-fleet-contract)
   * What does a Diode’s fleet contract do?
   * Is Diode something similar to IPFS?
 * Technology
