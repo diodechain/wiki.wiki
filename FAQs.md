@@ -37,7 +37,7 @@
 
 # Introduction
 ## What is Diode?
-Diode is an integrated Blockchain implementation of the Web3, the server-less internet and the decentralized web, targeted primarily at enabling IoT devices. It was designed to address the security and infrastructure needs of device-driven connected applications.
+Diode is an integrated blockchain implementation of the Web3, the server-less internet and the decentralized web, targeted primarily at enabling IoT devices. It was designed to address the security and infrastructure needs of device-driven connected applications.
 
 ## Where did the name “Diode” come from?
 We went back and forth with a ton of different potential names. We wanted the name of the technology and network etc… to connote something that really small things could interact with, and something that was secure. We wanted it to have some sort of face value to both Blockchain and IoT folks. It was a small electrical component that is fundamental to all electrical systems, and the use of the letters in the word kind of made a acronym for “Distributed Interent Of DEvices”
@@ -52,16 +52,7 @@ IPFS and Diode are both needed for a decentralized web3. IPFS is a distributed f
 
 
 # Applications
-## What can I do with Diode?
-Diode is a new decentralized Internet for connected devices, also known as the Web 3. We are building upon the Web3 movement. Currently we are looking at serving a number of groups of users: makers, corporates, consumers, independent journalists/free speech activists.
 
-- As a maker, you will be able to create server-less IoT devices. Your devices are securely reachable to you and your friends from anywhere in the world even if they are behind NATs or firewalls.
-
-- As a corporate, you can create e2e secure device connections which are resistant to attacks to the three pillars of the Web1/2: DNS, PKI, BGP. Attackers, including government actors, will have no chance to launch man-in-the-middle (MITM) attacks on your IoT rollout.
-
-- As a consumer, you can get full transparency on how your IoT devices are controlled and protect your privacy. There are no hidden server administrators anymore who have access to all your data.
-
-- As an independent journalist or a free speech activist, you can broadcast your video streams through the Web3 uninterruptible to your audience no matter what country on the planet.
 
 ## What are some of the interesting applications that can be created on Diode?
 You can build all kinds of Web3 applications on Diode. Take agriculture projects for example. There are lots of things you can do with agriculture. The most straightforward application would be monitoring connected devices over the Diode network. So, if you setup greenhouse monitoring on your Pi, then you can use the Diode network to monitor and control your device securely anywhere in the world. You can even use the Diode gateway at “yourname” .diode.link to showcase your solution to everybody, without needing a server.
@@ -74,6 +65,16 @@ Here are more examples for inspiration:
 - Uncensorable websites that live in the Diode network and are always reachable anywhere.
 - Decentralized friend to friend file sharing services
 - Secure Network bridges and Blockchain controlled VPN, (Blockchain Defined Networks BDN)
+
+Diode is a new decentralized Internet for connected devices, also known as the Web 3. We are building upon the Web3 movement. Currently we are looking at serving a number of groups of users: makers, corporates, consumers, independent journalists/free speech activists.
+
+- As a maker, you will be able to create server-less IoT devices. Your devices are securely reachable to you and your friends from anywhere in the world even if they are behind NATs or firewalls.
+
+- As a corporate, you can create e2e secure device connections which are resistant to attacks to the three pillars of the Web1/2: DNS, PKI, BGP. Attackers, including government actors, will have no chance to launch man-in-the-middle (MITM) attacks on your IoT rollout.
+
+- As a consumer, you can get full transparency on how your IoT devices are controlled and protect your privacy. There are no hidden server administrators anymore who have access to all your data.
+
+- As an independent journalist or a free speech activist, you can broadcast your video streams through the Web3 uninterruptible to your audience no matter what country on the planet.
 
 ## Would it be something that runs on the router or on the person’s computer in the future?
 Absolutely, it could be routers in the future. In fact, that is one of our use cases that we are currently developing.
