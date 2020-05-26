@@ -77,9 +77,9 @@ As a Miner / Service Provider: NOTE: Currently we are still working on fundament
 
 To mine in the test network you can checkout the mining software from https://github.com/diodechain/diode_server_ex. Put it up on your server and start.
 
-As a Maker with an embedded project: We are currently working on a README to get started. Come October onboarding and getting your devices into the Web3 should be straight forward on our test network.
+As a maker with an embedded project: We are currently working on a README to get started. Come October onboarding and getting your devices into the Web3 should be straight forward on our test network.
 
-As a Code Contributor: Check out our source code on Github https://github.com/diodechain. There is tons to do both in research and development. We’re working on publishing a list of tickets and tasks in the meantime. Contact us via Telegram group @diode_chain if you’re curious to help.
+As a code contributor: Check out our source code on Github https://github.com/diodechain. There is tons to do both in research and development. We’re working on publishing a list of tickets and tasks in the meantime.
 
 ## How can Diode compete with IOTA?
 IOTA is non-functional for IoT use cases apart from Demos and prototypes. It has at least two big problems:
@@ -143,7 +143,7 @@ SSH: If you’re not local, Diode is the only choice. (SSH is not using PKI) \ U
 
 HTTPS: Even if you’re local, there are security issues when using a self-signed certificate to accessing your Pi.
 
-## Why did you want to design edgeRPC? Why don’t you go for existing options such as gRPC or JsonRPC?
+## Why did you want to design edgeRPC? Why not gRPC or JsonRPC?
 At this stage, we use edgeRPC to allow nodes to interact with devices. We started out with ASN1 (like OpenSSL - super small binary format), and there is a chance that we would start using JsonRPC.
 
 ## Did you experience any “inconsistency issues” when using OpenSSL? For instance, the functions in OpenSSL could be different, such as the function interface parameters could be different.
