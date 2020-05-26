@@ -5,9 +5,7 @@
   * [What is Diode?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-diode)
   * [Where did the name “Diode” come from?](https://github.com/diodechain/wiki/wiki/FAQs#where-did-the-name-diode-come-from)
   * [Is Diode something similar to IPFS?](https://github.com/diodechain/wiki/wiki/FAQs#is-diode-something-similar-to-ipfs)
-* [Fleet Contracts](https://github.com/diodechain/wiki/wiki/FAQs#fleet-contracts)
-  * [What is a fleet contract?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-a-fleet-contract)
-  * [What does a Diode’s fleet contract do?](https://github.com/diodechain/wiki/wiki/FAQs#what-does-a-diodes-fleet-contract-do)
+
 * [Applications](https://github.com/diodechain/wiki/wiki/FAQs#applications)
   * What can I do with Diode?
   * What are some of the interesting applications that can be created on Diode?
@@ -18,6 +16,9 @@
   * How are we different from other existing blockchain protocols in the Web3 ecosystem?
   * How can Diode compete with IOTA?
 * [Technology](https://github.com/diodechain/wiki/wiki/FAQs#technology)
+  * [Fleet Contracts](https://github.com/diodechain/wiki/wiki/FAQs#fleet-contracts)
+    * [What is a fleet contract?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-a-fleet-contract)
+    * [What does a Diode’s fleet contract do?](https://github.com/diodechain/wiki/wiki/FAQs#what-does-a-diodes-fleet-contract-do)
   * Is Diode a permissioned or permissionless blockchain?
   * What is the difference between a full node, a light client, and a super light client?
   * [BlockQuick](https://github.com/diodechain/wiki/wiki/FAQs#blockquick)
