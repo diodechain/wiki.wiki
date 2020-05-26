@@ -7,7 +7,6 @@
   * [Is Diode something similar to IPFS?](https://github.com/diodechain/wiki/wiki/FAQs#is-diode-something-similar-to-ipfs)
 
 * [Applications](https://github.com/diodechain/wiki/wiki/FAQs#applications)
-  * What can I do with Diode?
   * What are some of the interesting applications that can be created on Diode?
   * How to publish a local webserver to Web3 with Diode?
   * Would it be something that runs on the router or on the person’s computer in the future?
