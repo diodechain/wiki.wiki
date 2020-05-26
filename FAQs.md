@@ -11,10 +11,10 @@
 * [Applications](https://github.com/diodechain/wiki/wiki/FAQs#applications)
   * What can I do with Diode?
   * What are some of the interesting applications that can be created on Diode?
+  * Would it be something that runs on the router or on the person’s computer in the future?
   * Is it really necessary to do it with blockchain technology?
   * How to persuade business leaders to assess the potential of Diode blockchain for their businesses?
   * How are we different from other existing blockchain protocols in the Web3 ecosystem?
-  * Would it be something that runs on the router or on the person’s computer in the future?
   * How can Diode compete with IOTA?
 * Technology
   * Is Diode a permissioned or permissionless blockchain?
@@ -78,8 +78,10 @@ Here are more examples for inspiration:
 - Decentralized friend to friend file sharing services
 - Secure Network bridges and Blockchain controlled VPN, (Blockchain Defined Networks BDN)
 
-## Is it really necessary to do it with blockchain technology?
+## Would it be something that runs on the router or on the person’s computer in the future?
+Absolutely, it could be routers in the future. In fact, that is one of our use cases that we are currently developing.
 
+## Is it really necessary to do it with blockchain technology?
 It is certainly not necessary, but there are advantages that we think will make this specific use case more attractive than the ones on the market today. Three of the immediate feature adds vs. other solutions are: you can publish content to a globally unique “domain” name of your choice, it’s free, and if you want to limit access to just a few viewers, you can do that regardless of the IP they are on.
 
 Because the tech is fully decentralized, it also has benefits for privacy. If a person wanted to publish a website - as a dev tool for localhost development, or as a long term site - they can do so with the only information about the website (other than its content) being the Diode address (just like an ETH public address). No ICANN registration, personal details, etc…. The fact that Web3/decentralized tech can stand toe-to-toe now with centralized tech in this, and other use cases, is a first. We wanted to prove this, and doing this as a proof-of-concept was so simple! The barrier to creating decentralized apps of this type is lower (in many ways) than centralized methods, and we believe will be much cheaper over time.
@@ -94,8 +96,7 @@ The difference is, for instance, IPFS only works with pre-hashed files, so live-
 
 
 
-## Would it be something that runs on the router or on the person’s computer in the future?
-Absolutely, it could be routers in the future. In fact, that is one of our use cases that we are currently developing.
+
 
 ## How can Diode compete with IOTA?
 IOTA is non-functional for IoT use cases apart from Demos and prototypes. It has at least two big problems:
