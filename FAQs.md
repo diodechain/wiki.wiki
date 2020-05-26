@@ -24,14 +24,14 @@
     * What is BlockQuick?
     * What is BlockQuick Reputation Table?
     * If BlockQuick Consensus Reputation Table wants to keep the whole history of blockchain, wouldn’t it make the IoT device slower?
-  * How did BlockQuick decide to use 100 last blocks in the reputation table? Where did the number come from? Why not more, why not less?
-* [More Technical Questions](https://github.com/diodechain/wiki/wiki/FAQs#more-technical-questions)
-  * So every DNS change is stored into the blockchain, forever?
-  * If you can https/ssh Pi through the local network, why do you need Diode network?
-  * Why did you want to design edgeRPC? Why not gRPC or JsonRPC?
-  * Did you experience any “inconsistency issues” when using OpenSSL?
-  * How are you using websocket?
-  * If you are using OpenSSL, does it mean you are using a CGo compiler?
+    * How did BlockQuick decide to use 100 last blocks in the reputation table? Where did the number come from? Why not more, why not less?
+  * [More Technical Questions](https://github.com/diodechain/wiki/wiki/FAQs#more-technical-questions)
+    * So every DNS change is stored into the blockchain, forever?
+    * If you can https/ssh Pi through the local network, why do you need Diode network?
+    * Why did you want to design edgeRPC? Why not gRPC or JsonRPC?
+    * Did you experience any “inconsistency issues” when using OpenSSL?
+    * How are you using websocket?
+    * If you are using OpenSSL, does it mean you are using a CGo compiler?
 
 # General Questions
 ## What is Diode?
