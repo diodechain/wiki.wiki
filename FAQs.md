@@ -1,6 +1,6 @@
 > Answers to questions about Diode
 
-Contents
+**Contents**
 * General Questions
   * [What is Diode?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-diode)
   * Where did the name “Diode” come from?
