@@ -1,4 +1,42 @@
 > Answers to questions about Diode
+- [General Questions](#general-questions)
+  * [What is Diode?](#what-is-diode-)
+  * [Where did the name “Diode” come from?](#where-did-the-name--diode--come-from-)
+  * [Is Diode something similar to IPFS?](#is-diode-something-similar-to-ipfs-)
+- [Applications](#applications)
+  * [What can I do with Diode?](#what-can-i-do-with-diode-)
+  * [What are some of the interesting applications that can be created on Diode?](#what-are-some-of-the-interesting-applications-that-can-be-created-on-diode-)
+  * [Would it be something that runs on the router or on the person’s computer in the future?](#would-it-be-something-that-runs-on-the-router-or-on-the-person-s-computer-in-the-future-)
+- [Business Values](#business-values)
+  * [Is it really necessary to do it with blockchain technology?](#is-it-really-necessary-to-do-it-with-blockchain-technology-)
+  * [How to persuade business leaders to assess the potential of Diode blockchain for their businesses?](#how-to-persuade-business-leaders-to-assess-the-potential-of-diode-blockchain-for-their-businesses-)
+  * [How are we different from other existing blockchain protocols in the Web3 ecosystem?](#how-are-we-different-from-other-existing-blockchain-protocols-in-the-web3-ecosystem-)
+  * [How can Diode compete with IOTA?](#how-can-diode-compete-with-iota-)
+- [Fleet Contracts](#fleet-contracts)
+  * [What is a fleet contract?](#what-is-a-fleet-contract-)
+  * [What does a Diode’s fleet contract do?](#what-does-a-diode-s-fleet-contract-do-)
+  * [Is Diode a permissioned or permissionless blockchain?](#is-diode-a-permissioned-or-permissionless-blockchain-)
+  * [What is the difference between a full node, a light client, and a super light client?](#what-is-the-difference-between-a-full-node--a-light-client--and-a-super-light-client-)
+- [BlockQuick](#blockquick)
+  * [What is BlockQuick?](#what-is-blockquick-)
+  * [What is BlockQuick Reputation Table?](#what-is-blockquick-reputation-table-)
+  * [If BlockQuick Consensus Reputation Table wants to keep the whole history of blockchain, wouldn’t it make the IoT device slower?](#if-blockquick-consensus-reputation-table-wants-to-keep-the-whole-history-of-blockchain--wouldn-t-it-make-the-iot-device-slower-)
+  * [How did BlockQuick decide to use 100 last blocks in the reputation table? Where did the number come from? Why not more, why not less?](#how-did-blockquick-decide-to-use-100-last-blocks-in-the-reputation-table--where-did-the-number-come-from--why-not-more--why-not-less-)
+- [More Technical Questions](#more-technical-questions)
+  * [So every DNS change is stored into the blockchain, forever?](#so-every-dns-change-is-stored-into-the-blockchain--forever-)
+  * [If you can https/ssh Pi through the local network, why do you need Diode network?](#if-you-can-https-ssh-pi-through-the-local-network--why-do-you-need-diode-network-)
+  * [Why did you want to design edgeRPC? Why not gRPC or JsonRPC?](#why-did-you-want-to-design-edgerpc--why-not-grpc-or-jsonrpc-)
+  * [Did you experience any “inconsistency issues” when using OpenSSL?](#did-you-experience-any--inconsistency-issues--when-using-openssl-)
+  * [How are you using websocket?](#how-are-you-using-websocket-)
+  * [If you are using OpenSSL, does it mean you are using a CGo compiler?](#if-you-are-using-openssl--does-it-mean-you-are-using-a-cgo-compiler-)
+
+
+
+
+
+xxxxx
+
+
 
 **Contents**
 * [General Questions](https://github.com/diodechain/wiki/wiki/FAQs#general-questions)
