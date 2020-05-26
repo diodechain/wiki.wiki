@@ -47,7 +47,7 @@ IPFS is about static file storage - it does that really well. Diode is more of a
 
 IPFS and Diode are both needed for a decentralized web3. IPFS is a distributed file system that allows storing static content, while Diode network enables secure real-time end2end encrypted communication. What makes Diode unique is there are lots of interesting things you can do with Diode. In addition to files, Diode allows you to do live video streaming, chat applications, office applications where users get to modify their contents,… are some of the good examples illustrating real-time data streams possible applications.
 
-# Fleet contracts
+# Fleet Contracts
 ## What is a fleet contract?
 A fleet contract is a smart contract that stores the identidies of clients (public keys) that have permissions to communicate. What is a smart contract? When we talk about smart contracts, we are not referring to legally binding contracts. A fleet contract is a smart contract; a smart contract is essentailly a set of instructions written in computer code that is stored on a blockchain.
 
@@ -84,7 +84,7 @@ Here are more examples for inspiration:
 ## Would it be something that runs on the router or on the person’s computer in the future?
 Absolutely, it could be routers in the future. In fact, that is one of our use cases that we are currently developing.
 
-# Business values
+# Business Values
 ## Is it really necessary to do it with blockchain technology?
 It is certainly not necessary, but there are advantages that we think will make this specific use case more attractive than the ones on the market today. Three of the immediate feature adds vs. other solutions are: you can publish content to a globally unique “domain” name of your choice, it’s free, and if you want to limit access to just a few viewers, you can do that regardless of the IP they are on.
 
@@ -150,7 +150,7 @@ Pro Big
 - Larger tables increase the cost of an attack
 - Variability vs Stability
 
-# More technical questions
+# More Technical Questions
 ## So every DNS change is stored into the blockchain, forever?
 The question came from some comments from Hacker News (https://news.ycombinator.com/item?id=20764104#20764865) “So every DNS change is stored into the blockchain, forever? Will you have to download terabytes and terabytes of the blockchain in order to serve as a node? Why is that kind of audit history necessary?”
 
