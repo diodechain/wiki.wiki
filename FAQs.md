@@ -23,7 +23,9 @@
   * If BlockQuick Consensus Reputation Table wants to keep the whole history of blockchain, wouldn’t it make the IoT device slower?
   * How did BlockQuick decide to use 100 last blocks in the reputation table? Where did the number come from? Why not more, why not less?
   * So every DNS change is stored into the blockchain, forever?
-
+  * If you can https/ssh Pi through the local network, why do you need Diode network?
+  * Why did you want to design edgeRPC? Why not gRPC or JsonRPC?
+  * Did you experience any “inconsistency issues” when using OpenSSL?
 
 # General Questions
 ## What is Diode?
@@ -151,8 +153,8 @@ HTTPS: Even if you’re local, there are security issues when using a self-signe
 ## Why did you want to design edgeRPC? Why not gRPC or JsonRPC?
 At this stage, we use edgeRPC to allow nodes to interact with devices. We started out with ASN1 (like OpenSSL - super small binary format), and there is a chance that we would start using JsonRPC.
 
-## Did you experience any “inconsistency issues” when using OpenSSL? For instance, the functions in OpenSSL could be different, such as the function interface parameters could be different.
-When choosing a secure communication channel, we looked at RLPx and TLS (OpenSSL). We decided to use OpenSSL, but forced it into using Secp256k1 to ensure both sides authenticate with their Eth wallet keys. But this means we are forcing OpenSSL to only accept Secp256k1 and self-signed certificates (self signed using the wallet key).
+## Did you experience any “inconsistency issues” when using OpenSSL? 
+So, the question refers to the functions in OpenSSL could be different, such as the function interface parameters could be different. When choosing a secure communication channel, we looked at RLPx and TLS (OpenSSL). We decided to use OpenSSL, but forced it into using Secp256k1 to ensure both sides authenticate with their Eth wallet keys. But this means we are forcing OpenSSL to only accept Secp256k1 and self-signed certificates (self signed using the wallet key).
 
 OpenSSL does support Secp256k1. However, not all TLS libraries and clients support Secp256k1 at this time. So this can lead to connection issues when not using OpenSSL. We will be researching other libraries such as ARMmbed, wolfSSL, and SChannel for that matter.
 
