@@ -1,7 +1,7 @@
 > Answers to questions about Diode
 
 **Contents**
-* [General Questions](https://github.com/diodechain/wiki/wiki/FAQs#general-questions)
+* [Introduction](https://github.com/diodechain/wiki/wiki/FAQs#introduction)
   * [What is Diode?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-diode)
   * [Where did the name “Diode” come from?](https://github.com/diodechain/wiki/wiki/FAQs#where-did-the-name-diode-come-from)
   * [Is Diode something similar to IPFS?](https://github.com/diodechain/wiki/wiki/FAQs#is-diode-something-similar-to-ipfs)
@@ -34,7 +34,7 @@
   * How are you using websocket?
   * If you are using OpenSSL, does it mean you are using a CGo compiler?
 
-# General Questions
+# Introduction
 ## What is Diode?
 Diode is an integrated Blockchain implementation of the Web3, the server-less internet and the decentralized web, targeted primarily at enabling IoT devices. It was designed to address the security and infrastructure needs of device-driven connected applications.
 
