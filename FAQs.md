@@ -20,12 +20,12 @@
 * Technology
   * Is Diode a permissioned or permissionless blockchain?
   * What is the difference between a full node, a light client, and a super light client?
-# [BlockQuick](https://github.com/diodechain/wiki/wiki/FAQs#blockquick)
+* [BlockQuick](https://github.com/diodechain/wiki/wiki/FAQs#blockquick)
   * What is BlockQuick?
   * What is BlockQuick Reputation Table?
   * If BlockQuick Consensus Reputation Table wants to keep the whole history of blockchain, wouldn’t it make the IoT device slower?
   * How did BlockQuick decide to use 100 last blocks in the reputation table? Where did the number come from? Why not more, why not less?
-# [More technical questions](https://github.com/diodechain/wiki/wiki/FAQs#more-technical-questions)
+* [More technical questions](https://github.com/diodechain/wiki/wiki/FAQs#more-technical-questions)
   * So every DNS change is stored into the blockchain, forever?
   * If you can https/ssh Pi through the local network, why do you need Diode network?
   * Why did you want to design edgeRPC? Why not gRPC or JsonRPC?
