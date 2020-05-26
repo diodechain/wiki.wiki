@@ -4,8 +4,9 @@ Contents
 * General Questions
   * What is Diode?
   * Where did the name “Diode” come from?
-* * What is a fleet contract?
-
+  * What is a fleet contract?
+  * What does a Diode’s fleet contract do?
+  * Is Diode something similar to IPFS?
 * Technology
 
 ## What is Diode?
