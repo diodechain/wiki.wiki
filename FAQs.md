@@ -7,6 +7,10 @@
   * [What is a fleet contract?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-a-fleet-contract)
   * What does a Diode’s fleet contract do?
   * Is Diode something similar to IPFS?
+  * What can I do with Diode?
+  * What are some of the interesting applications that can be created on Diode?
+  * Is it really necessary to do it with blockchain technology?
+  * How to persuade business leaders to assess the potential of Diode blockchain for their businesses?
 * Technology
 
 # General Questions
@@ -48,8 +52,8 @@ You can build all kinds of Web3 applications on Diode. Here are some examples:
 - Decentralized IoT services such as video cameras that can stream or broadcast video data without the need for a central server.
 - Server-less IoT fleets that would not have any administrators that can spy on the IoT devices, but they would only be managed by transparent and auditable smart contracts.
 - Decentralized messaging apps that can send messages, data and tokens, and can’t be stopped.
-- Uncensorable websites that live in the Diode Network and are always reachable from everywhere.
-- Decentralized Friend to Friend File sharing services
+- Uncensorable websites that live in the Diode network and are always reachable anywhere.
+- Decentralized friend to friend file sharing services
 - Secure Network bridges and Blockchain controlled VPN, (Blockchain Defined Networks BDN)
 
 ## Is it really necessary to do it with blockchain technology?
