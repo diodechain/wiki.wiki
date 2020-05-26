@@ -7,7 +7,7 @@
   * [Is Diode something similar to IPFS?](https://github.com/diodechain/wiki/wiki/FAQs#is-diode-something-similar-to-ipfs)
 * [Fleet Contracts](https://github.com/diodechain/wiki/wiki/FAQs#fleet-contracts)
   * [What is a fleet contract?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-a-fleet-contract)
-  * What does a Diode’s fleet contract do?
+  * [What does a Diode’s fleet contract do?](https://github.com/diodechain/wiki/wiki/FAQs#what-does-a-diodes-fleet-contract-do)
 * [Applications](https://github.com/diodechain/wiki/wiki/FAQs#applications)
   * What can I do with Diode?
   * What are some of the interesting applications that can be created on Diode?
