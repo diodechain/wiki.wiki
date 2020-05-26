@@ -4,6 +4,7 @@
 * [General Questions](https://github.com/diodechain/wiki/wiki/FAQs#general-questions)
   * [What is Diode?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-diode)
   * [Where did the name “Diode” come from?](https://github.com/diodechain/wiki/wiki/FAQs#where-did-the-name-diode-come-from)
+* [Fleet contracts](https://github.com/diodechain/wiki/wiki/FAQs#fleet-contracts)
   * [What is a fleet contract?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-a-fleet-contract)
   * What does a Diode’s fleet contract do?
   * Is Diode something similar to IPFS?
@@ -37,6 +38,7 @@ We went back and forth with a ton of different potential names. We wanted the na
 
 With the Diode tech, now all sorts of apps/devices/systems can interact directly with a public blockchain - cell phones, laptops, Raspberry Pis, Arduinos, etc… can all interact as part of a decentralized Web3 ecosystem.
 
+# Fleet contracts
 ## What is a fleet contract?
 A fleet contract is a smart contract that stores the identidies of clients (public keys) that have permissions to communicate. What is a smart contract? When we talk about smart contracts, we are not referring to legally binding contracts. A fleet contract is a smart contract; a smart contract is essentailly a set of instructions written in computer code that is stored on a blockchain.
 
