@@ -64,3 +64,40 @@ The persuasion of software engineers and business leaders will be a road we have
 We are seeing a number of players in the ecosystem doing some great work developing frameworks to build blockchains. But Diode has a different approach. Diode is a blockchain which empowers developers to build data applications on top and build a better Internet. If you want to compare Diode with other existing projects, the closest would be dat-protocol, Ethereum-Swarm, and IPFS.
 
 The difference is, for instance, IPFS only works with pre-hashed files, so live-streaming and web conferencing for example, would not work. Diode, on the other hand, is a general network layer. It is designed to work for all kind of network applications.
+
+## What are some of the possible applications for small-scale agriculture projects?
+There are lots of things you can do with agriculture. The most straightforward application would be monitoring connected devices over the Diode Network. So, if you setup greenhouse monitoring on your Pi, then you can use the Diode Network to monitor and control your device securely anywhere in the world. You can even use the Diode gateway at “yourname” .diode.link to showcase your solution to everybody, without needing a server.
+
+## Would it be something that runs on the router or on the person’s computer in the future?
+Absolutely, it could be routers in the future. In fact, that is one of our use cases that we are currently developing.
+
+## How do I get started with Diode Chain?
+As a Miner / Service Provider: NOTE: Currently we are still working on fundamental changes regularly and would often restart the test network from scratch – If you run a node, you will have to do the same or risk living on your own fork net.
+
+To mine in the test network you can checkout the mining software from https://github.com/diodechain/diode_server_ex. Put it up on your server and start.
+
+As a Maker with an embedded project: We are currently working on a README to get started. Come October onboarding and getting your devices into the Web3 should be straight forward on our test network.
+
+As a Code Contributor: Check out our source code on Github https://github.com/diodechain. There is tons to do both in research and development. We’re working on publishing a list of tickets and tasks in the meantime. Contact us via Telegram group @diode_chain if you’re curious to help.
+
+## How can Diode compete with IOTA?
+IOTA is non-functional for IoT use cases apart from Demos and prototypes. It has at least two big problems:
+
+- IOTA doesn’t have smart contracts. This limits use cases to 0.1% of what is possible.
+- IOTA doesn’t run on 99% of IoT devices (runs only on luxury Cars with “real computers inside”)
+Minimal client hardware requirements for an IOTA node:
+- 4+ GB of RAM
+- 8+ GB of Storage
+- Java 1.8.0_151 or higher.
+- Light nodes do not exist – They market a centralized RPC client as light node.
+
+And one new problem: The old algorithm didn’t scale decentralized; it was centralized. IOTA is now in the middle of changing the core Consensus to “Coordicide”. This will mean any production deployments will have to wait until at least 2022.
+
+Technology
+## Is Diode Chain a permissioned or permissionless blockchain?
+Diode Chain is a permissionless, decentralized public blockchain which requires minimal computational power to join.
+
+## What is BlockQuick?
+Developed by the Diode team, BlockQuick is the first super light client protocol for Ethereum that addresses the issue of man-in-the-middle attacks and eclipse attacks. It is capable of preventing attacks because it doesn’t depend solely on choosing the longest chain with the highest difficulty on the Proof-of-Work (PoW) network when validating a block. Instead, it validates a block based on the so-called Consensus Reputation Table.
+
+BlockQuick super light client protocol is designed for anyone who hopes to connect IoT devices to public blockchains. Unlike the current full sync, fast sync, or light sync requirements (i.e. a full sync typically requires more than 200GB of disk storage), through BlockQuick the device only needs a handshake size of 20KB to establish the most recent block hash. The design enables a client to sync up to a recent block with a consensus reputation table.
