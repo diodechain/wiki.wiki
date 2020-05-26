@@ -50,3 +50,9 @@ You can build all kinds of Web3 applications on Diode. Here are some examples:
 - Uncensorable websites that live in the Diode Network and are always reachable from everywhere.
 - Decentralized Friend to Friend File sharing services
 - Secure Network bridges and Blockchain controlled VPN, (Blockchain Defined Networks BDN)
+
+## There are several existing tools already pretty available to developers, helping them achieving the task of “demoing websites without deploying,” is it really necessary to do it with blockchain technology?
+
+It is certainly not necessary, but there are advantages that we think will make this specific use case more attractive than the ones on the market today. Three of the immediate feature adds vs. other solutions are: you can publish content to a globally unique “domain” name of your choice, it’s free, and if you want to limit access to just a few viewers, you can do that regardless of the IP they are on.
+
+Because the tech is fully decentralized, it also has benefits for privacy. If a person wanted to publish a website - as a dev tool for localhost development, or as a long term site - they can do so with the only information about the website (other than its content) being the Diode address (just like an ETH public address). No ICANN registration, personal details, etc…. The fact that Web3/decentralized tech can stand toe-to-toe now with centralized tech in this, and other use cases, is a first. We wanted to prove this, and doing this as a proof-of-concept was so simple! The barrier to creating decentralized apps of this type is lower (in many ways) than centralized methods, and we believe will be much cheaper over time.
