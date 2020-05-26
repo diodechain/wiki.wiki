@@ -20,7 +20,7 @@
 * [Technology](https://github.com/diodechain/wiki/wiki/FAQs#technology)
   * Is Diode a permissioned or permissionless blockchain?
   * What is the difference between a full node, a light client, and a super light client?
-    * [BlockQuick](https://github.com/diodechain/wiki/wiki/FAQs#blockquick)
+  * [BlockQuick](https://github.com/diodechain/wiki/wiki/FAQs#blockquick)
     * What is BlockQuick?
     * What is BlockQuick Reputation Table?
     * If BlockQuick Consensus Reputation Table wants to keep the whole history of blockchain, wouldn’t it make the IoT device slower?
