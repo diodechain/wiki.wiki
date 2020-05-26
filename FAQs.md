@@ -20,6 +20,9 @@
   * What is BlockQuick?
   * What is the difference between a full node, a light client, and a super light client?
   * What is BlockQuick Reputation Table?
+  * If BlockQuick Consensus Reputation Table wants to keep the whole history of blockchain, wouldn’t it make the IoT device slower?
+  * How did BlockQuick decide to use 100 last blocks in the reputation table? Where did the number come from? Why not more, why not less?
+  * So every DNS change is stored into the blockchain, forever?
 
 
 # General Questions
@@ -123,7 +126,7 @@ The BlockQuick consensus reputation table is not designed to keep the whole hist
 ## How did BlockQuick decide to use 100 last blocks in the reputation table? Where did the number come from? Why not more, why not less?
 The current proof of concept clients are working with consensus table sizes of 100.
 
-## What we learned in Ethereum is that small miners are fluctuating a lot, while big miners stay for very long periods. So for the reputation table size, the question is how we can achieve the maximum consensus stability.
+What we learned in Ethereum is that small miners are fluctuating a lot, while big miners stay for very long periods. So for the reputation table size, the question is how we can achieve the maximum consensus stability.
 
 Factors influencing the size of the table:
 
