@@ -9,6 +9,7 @@
   * Is Diode something similar to IPFS?
 * Technology
 
+# General Questions
 ## What is Diode?
 Diode is an integrated Blockchain implementation of the Web3, the server-less internet and the decentralized web, targeted primarily at enabling IoT devices. It was designed to address the security and infrastructure needs of device-driven connected applications.
 
@@ -93,7 +94,7 @@ Minimal client hardware requirements for an IOTA node:
 
 And one new problem: The old algorithm didn’t scale decentralized; it was centralized. IOTA is now in the middle of changing the core Consensus to “Coordicide”. This will mean any production deployments will have to wait until at least 2022.
 
-Technology
+# Technology
 ## Is Diode Chain a permissioned or permissionless blockchain?
 Diode Chain is a permissionless, decentralized public blockchain which requires minimal computational power to join.
 
