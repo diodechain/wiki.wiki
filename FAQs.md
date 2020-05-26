@@ -42,11 +42,11 @@ As a Consumer, you can get full transparency on how your IoT devices are control
 ## What are some of the interesting applications that can be created on Diode?
 You can build all kinds of Web3 applications on Diode. Here are some examples:
 
-Decentralized IoT services such as video cameras that can stream or broadcast video data without the need for a central server.
-Server-less IoT fleets that would not have any administrators that can spy on the IoT devices, but they would only be managed by transparent and auditable smart contracts.
-Decentralized messaging apps that can send messages, data and tokens, and can’t be stopped.
-Uncensorable websites that live in the Diode Network and are always reachable from everywhere.
-Decentralized Friend to Friend File sharing services
-Secure Network bridges and Blockchain controlled VPN, (Blockchain Defined Networks BDN)
+- Decentralized IoT services such as video cameras that can stream or broadcast video data without the need for a central server.
+- Server-less IoT fleets that would not have any administrators that can spy on the IoT devices, but they would only be managed by transparent and auditable smart contracts.
+- Decentralized messaging apps that can send messages, data and tokens, and can’t be stopped.
+- Uncensorable websites that live in the Diode Network and are always reachable from everywhere.
+- Decentralized Friend to Friend File sharing services
+- Secure Network bridges and Blockchain controlled VPN, (Blockchain Defined Networks BDN)
 
 As an Independent Journalist or a Free Speech Activist, you can broadcast your video streams through the Web3 uninterruptible to your audience no matter what country on the planet.
