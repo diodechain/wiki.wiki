@@ -16,8 +16,10 @@
   * Would it be something that runs on the router or on the person’s computer in the future?
   * How can Diode compete with IOTA?
 * Technology
-  * Is Diode Chain a permissioned or permissionless blockchain?
-
+  * Is Diode a permissioned or permissionless blockchain?
+  * What is BlockQuick?
+  * What is the difference between a full node, a light client, and a super light client?
+  * What is BlockQuick Reputation Table?
 
 
 # General Questions
@@ -97,8 +99,8 @@ Minimal client hardware requirements for an IOTA node:
 And one new problem: The old algorithm didn’t scale decentralized; it was centralized. IOTA is now in the middle of changing the core Consensus to “Coordicide”. This will mean any production deployments will have to wait until at least 2022.
 
 # Technology
-## Is Diode Chain a permissioned or permissionless blockchain?
-Diode Chain is a permissionless, decentralized public blockchain which requires minimal computational power to join.
+## Is Diode a permissioned or permissionless blockchain?
+Diode is a permissionless, decentralized public blockchain which requires minimal computational power to join.
 
 ## What is BlockQuick?
 Developed by the Diode team, BlockQuick is the first super light client protocol for Ethereum that addresses the issue of man-in-the-middle attacks and eclipse attacks. It is capable of preventing attacks because it doesn’t depend solely on choosing the longest chain with the highest difficulty on the Proof-of-Work (PoW) network when validating a block. Instead, it validates a block based on the so-called Consensus Reputation Table.
