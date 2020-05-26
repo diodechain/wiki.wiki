@@ -33,11 +33,13 @@ IPFS and Diode are both needed for a decentralized web3. IPFS is a distributed f
 ## What can I do with Diode?
 Diode is a new decentralized Internet for connected devices, also known as the Web 3. We are building upon the Web3 movement. Currently we are looking at serving a number of groups of users: makers, corporates, consumers, independent journalists/free speech activists.
 
-As a Maker, you will be able to create server-less IoT devices. Your devices are securely reachable to you and your friends from anywhere in the world even if they are behind NATs or firewalls.
+- As a maker, you will be able to create server-less IoT devices. Your devices are securely reachable to you and your friends from anywhere in the world even if they are behind NATs or firewalls.
 
-As a Corporate, you can create e2e secure device connections which are resistant to attacks to the three pillars of the Web1/2: DNS, PKI, BGP. Attackers, including government actors, will have no chance to launch man-in-the-middle (MITM) attacks on your IoT rollout.
+- As a corporate, you can create e2e secure device connections which are resistant to attacks to the three pillars of the Web1/2: DNS, PKI, BGP. Attackers, including government actors, will have no chance to launch man-in-the-middle (MITM) attacks on your IoT rollout.
 
-As a Consumer, you can get full transparency on how your IoT devices are controlled and protect your privacy. There are no hidden server administrators anymore who have access to all your data.
+- As a consumer, you can get full transparency on how your IoT devices are controlled and protect your privacy. There are no hidden server administrators anymore who have access to all your data.
+
+- As an independent journalist or a free speech activist, you can broadcast your video streams through the Web3 uninterruptible to your audience no matter what country on the planet.
 
 ## What are some of the interesting applications that can be created on Diode?
 You can build all kinds of Web3 applications on Diode. Here are some examples:
@@ -48,5 +50,3 @@ You can build all kinds of Web3 applications on Diode. Here are some examples:
 - Uncensorable websites that live in the Diode Network and are always reachable from everywhere.
 - Decentralized Friend to Friend File sharing services
 - Secure Network bridges and Blockchain controlled VPN, (Blockchain Defined Networks BDN)
-
-As an Independent Journalist or a Free Speech Activist, you can broadcast your video streams through the Web3 uninterruptible to your audience no matter what country on the planet.
