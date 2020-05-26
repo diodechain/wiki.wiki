@@ -11,7 +11,14 @@
   * What are some of the interesting applications that can be created on Diode?
   * Is it really necessary to do it with blockchain technology?
   * How to persuade business leaders to assess the potential of Diode blockchain for their businesses?
+  * How are we different from other existing blockchain protocols in the Web3 ecosystem?
+  * What are some of the possible applications for small-scale agriculture projects?
+  * Would it be something that runs on the router or on the person’s computer in the future?
+  * How can Diode compete with IOTA?
 * Technology
+  * Is Diode Chain a permissioned or permissionless blockchain?
+
+
 
 # General Questions
 ## What is Diode?
@@ -75,15 +82,6 @@ There are lots of things you can do with agriculture. The most straightforward a
 
 ## Would it be something that runs on the router or on the person’s computer in the future?
 Absolutely, it could be routers in the future. In fact, that is one of our use cases that we are currently developing.
-
-## How do I get started with Diode Chain?
-As a Miner / Service Provider: NOTE: Currently we are still working on fundamental changes regularly and would often restart the test network from scratch – If you run a node, you will have to do the same or risk living on your own fork net.
-
-To mine in the test network you can checkout the mining software from https://github.com/diodechain/diode_server_ex. Put it up on your server and start.
-
-As a maker with an embedded project: We are currently working on a README to get started. Come October onboarding and getting your devices into the Web3 should be straight forward on our test network.
-
-As a code contributor: Check out our source code on Github https://github.com/diodechain. There is tons to do both in research and development. We’re working on publishing a list of tickets and tasks in the meantime.
 
 ## How can Diode compete with IOTA?
 IOTA is non-functional for IoT use cases apart from Demos and prototypes. It has at least two big problems:
