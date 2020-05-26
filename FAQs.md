@@ -15,7 +15,6 @@
   * How to persuade business leaders to assess the potential of Diode blockchain for their businesses?
   * How are we different from other existing blockchain protocols in the Web3 ecosystem?
   * How can Diode compete with IOTA?
-* [Technology](https://github.com/diodechain/wiki/wiki/FAQs#technology)
   * [Fleet Contracts](https://github.com/diodechain/wiki/wiki/FAQs#fleet-contracts)
     * [What is a fleet contract?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-a-fleet-contract)
     * [What does a Diode’s fleet contract do?](https://github.com/diodechain/wiki/wiki/FAQs#what-does-a-diodes-fleet-contract-do)
@@ -106,7 +105,6 @@ Minimal client hardware requirements for an IOTA node:
 
 And one new problem: The old algorithm didn’t scale decentralized; it was centralized. IOTA is now in the middle of changing the core Consensus to “Coordicide”. This will mean any production deployments will have to wait until at least 2022.
 
-# Technology
 # Fleet Contracts
 ## What is a fleet contract?
 A fleet contract is a smart contract that stores the identidies of clients (public keys) that have permissions to communicate. What is a smart contract? When we talk about smart contracts, we are not referring to legally binding contracts. A fleet contract is a smart contract; a smart contract is essentailly a set of instructions written in computer code that is stored on a blockchain.
