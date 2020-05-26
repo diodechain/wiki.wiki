@@ -12,6 +12,7 @@
   * What can I do with Diode?
   * What are some of the interesting applications that can be created on Diode?
   * Would it be something that runs on the router or on the person’s computer in the future?
+* [Business values](https://github.com/diodechain/wiki/wiki/FAQs#business-values)
   * Is it really necessary to do it with blockchain technology?
   * How to persuade business leaders to assess the potential of Diode blockchain for their businesses?
   * How are we different from other existing blockchain protocols in the Web3 ecosystem?
@@ -81,6 +82,7 @@ Here are more examples for inspiration:
 ## Would it be something that runs on the router or on the person’s computer in the future?
 Absolutely, it could be routers in the future. In fact, that is one of our use cases that we are currently developing.
 
+# Business values
 ## Is it really necessary to do it with blockchain technology?
 It is certainly not necessary, but there are advantages that we think will make this specific use case more attractive than the ones on the market today. Three of the immediate feature adds vs. other solutions are: you can publish content to a globally unique “domain” name of your choice, it’s free, and if you want to limit access to just a few viewers, you can do that regardless of the IP they are on.
 
