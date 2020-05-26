@@ -17,7 +17,7 @@
   * How to persuade business leaders to assess the potential of Diode blockchain for their businesses?
   * How are we different from other existing blockchain protocols in the Web3 ecosystem?
   * How can Diode compete with IOTA?
-* Technology(https://github.com/diodechain/wiki/wiki/FAQs#technology)
+* [Technology](https://github.com/diodechain/wiki/wiki/FAQs#technology)
   * Is Diode a permissioned or permissionless blockchain?
   * What is the difference between a full node, a light client, and a super light client?
 * [BlockQuick](https://github.com/diodechain/wiki/wiki/FAQs#blockquick)
