@@ -2,7 +2,7 @@
 
 Contents
 * General Questions
-* * What is Diode?
+* * * What is Diode?
 * * Where did the name “Diode” come from?
 * * What is a fleet contract?
 
