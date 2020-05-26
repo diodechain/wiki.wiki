@@ -5,19 +5,19 @@
   * [What is Diode?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-diode)
   * [Where did the name “Diode” come from?](https://github.com/diodechain/wiki/wiki/FAQs#where-did-the-name-diode-come-from)
   * [Is Diode something similar to IPFS?](https://github.com/diodechain/wiki/wiki/FAQs#is-diode-something-similar-to-ipfs)
-* [Fleet contracts](https://github.com/diodechain/wiki/wiki/FAQs#fleet-contracts)
+* [Fleet Contracts](https://github.com/diodechain/wiki/wiki/FAQs#fleet-contracts)
   * [What is a fleet contract?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-a-fleet-contract)
   * What does a Diode’s fleet contract do?
 * [Applications](https://github.com/diodechain/wiki/wiki/FAQs#applications)
   * What can I do with Diode?
   * What are some of the interesting applications that can be created on Diode?
   * Would it be something that runs on the router or on the person’s computer in the future?
-* [Business values](https://github.com/diodechain/wiki/wiki/FAQs#business-values)
+* [Business Values](https://github.com/diodechain/wiki/wiki/FAQs#business-values)
   * Is it really necessary to do it with blockchain technology?
   * How to persuade business leaders to assess the potential of Diode blockchain for their businesses?
   * How are we different from other existing blockchain protocols in the Web3 ecosystem?
   * How can Diode compete with IOTA?
-* Technology
+* Technology(https://github.com/diodechain/wiki/wiki/FAQs#technology)
   * Is Diode a permissioned or permissionless blockchain?
   * What is the difference between a full node, a light client, and a super light client?
 * [BlockQuick](https://github.com/diodechain/wiki/wiki/FAQs#blockquick)
@@ -25,7 +25,7 @@
   * What is BlockQuick Reputation Table?
   * If BlockQuick Consensus Reputation Table wants to keep the whole history of blockchain, wouldn’t it make the IoT device slower?
   * How did BlockQuick decide to use 100 last blocks in the reputation table? Where did the number come from? Why not more, why not less?
-* [More technical questions](https://github.com/diodechain/wiki/wiki/FAQs#more-technical-questions)
+* [More Technical Questions](https://github.com/diodechain/wiki/wiki/FAQs#more-technical-questions)
   * So every DNS change is stored into the blockchain, forever?
   * If you can https/ssh Pi through the local network, why do you need Diode network?
   * Why did you want to design edgeRPC? Why not gRPC or JsonRPC?
