@@ -10,8 +10,8 @@
   * What can I do with Diode?
   * What are some of the interesting applications that can be created on Diode?
   * How to publish a local webserver to Web3 with Diode?
-  * Is it possible to perform real-time video streaming with Raspberry Pi with Diode?
   * Would it be something that runs on the router or on the person’s computer in the future?
+  * Is it possible to perform real-time video streaming with Raspberry Pi with Diode?
 * [Business Values](https://github.com/diodechain/wiki/wiki/FAQs#business-values)
   * Is it really necessary to do it with blockchain technology?
   * How to persuade business leaders to assess the potential of Diode blockchain for their businesses?
