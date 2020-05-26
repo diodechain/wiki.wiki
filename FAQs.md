@@ -124,14 +124,12 @@ The current proof of concept clients are working with consensus table sizes of 1
 Factors influencing the size of the table:
 
 Pro Small
-
-Smaller tables mean fewer bytes to transport and store
-Large/Infinite tables would collect “zombies”
+- Smaller tables mean fewer bytes to transport and store
+- Large/infinite tables would collect “zombies”
 
 Pro Big
-
-Larger tables increase the cost of an attack
-Variability vs Stability
+- Larger tables increase the cost of an attack
+- Variability vs Stability
 
 ## So every DNS change is stored into the blockchain, forever?
 The question came from some comments from Hacker News (https://news.ycombinator.com/item?id=20764104#20764865) “So every DNS change is stored into the blockchain, forever? Will you have to download terabytes and terabytes of the blockchain in order to serve as a node? Why is that kind of audit history necessary?”
