@@ -3,7 +3,7 @@
 **Contents**
 * General Questions
   * [What is Diode?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-diode)
-  * Where did the name “Diode” come from?
+  * [Where did the name “Diode” come from?](Where did the name “Diode” come from?)
   * What is a fleet contract?
   * What does a Diode’s fleet contract do?
   * Is Diode something similar to IPFS?
