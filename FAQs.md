@@ -8,7 +8,7 @@
 * [Fleet contracts](https://github.com/diodechain/wiki/wiki/FAQs#fleet-contracts)
   * [What is a fleet contract?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-a-fleet-contract)
   * What does a Diode’s fleet contract do?
-  * Is Diode something similar to IPFS?
+* [Applications](https://github.com/diodechain/wiki/wiki/FAQs#applications)
   * What can I do with Diode?
   * What are some of the interesting applications that can be created on Diode?
   * Is it really necessary to do it with blockchain technology?
@@ -54,7 +54,7 @@ A smart contract is a computer program, and smart contracts store data. The logi
 What a Diode’s fleet contract does is it manages the whitelist of idendities (public keys) of clients who can communicate with each other. It provides a number of functions to facilitate secure communications, including client registration, client deregistration, protected or private connections, and other functions.
 
 
-
+# Applications
 ## What can I do with Diode?
 Diode is a new decentralized Internet for connected devices, also known as the Web 3. We are building upon the Web3 movement. Currently we are looking at serving a number of groups of users: makers, corporates, consumers, independent journalists/free speech activists.
 
