@@ -9,9 +9,9 @@
 * [Applications](https://github.com/diodechain/wiki/wiki/FAQs#applications)
   * [What are some of the applications that can be created on Diode?](https://github.com/diodechain/wiki/wiki/FAQs#what-are-some-of-the-applications-that-can-be-created-on-diode)
   * [How to publish a local webserver to Web3 with Diode?](https://github.com/diodechain/wiki/wiki/FAQs#how-to-publish-a-local-webserver-to-web3-with-diode)
-  * [Would it be something that runs on the router or on the person’s computer in the future?](https://github.com/diodechain/wiki/wiki/FAQs#would-it-be-something-that-runs-on-the-router-or-on-the-persons-computer-in-the-future?)
+  * [Would it be something that runs on the router or on the person’s computer in the future?](https://github.com/diodechain/wiki/wiki/FAQs#would-it-be-something-that-runs-on-the-router-or-on-the-persons-computer-in-the-future)
 * [Business Values](https://github.com/diodechain/wiki/wiki/FAQs#business-values)
-  * Is it really necessary to do it with blockchain technology?
+  * [Is it really necessary to do it with blockchain technology?](https://github.com/diodechain/wiki/wiki/FAQs#is-it-really-necessary-to-do-it-with-blockchain-technology)
   * How to persuade business leaders to assess the potential of Diode blockchain for their businesses?
   * How are we different from other existing blockchain protocols in the Web3 ecosystem?
   * How can Diode compete with IOTA?
