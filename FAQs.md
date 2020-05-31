@@ -25,8 +25,8 @@
   * [If BlockQuick Consensus Reputation Table wants to keep the whole history of blockchain, wouldn’t it make the IoT device slower?](https://github.com/diodechain/wiki/wiki/FAQs#if-blockquick-consensus-reputation-table-wants-to-keep-the-whole-history-of-blockchain-wouldnt-it-make-the-iot-device-slower)
   * [How did BlockQuick decide to use 100 last blocks in the reputation table? Where did the number come from? Why not more, why not less?](https://github.com/diodechain/wiki/wiki/FAQs#how-did-blockquick-decide-to-use-100-last-blocks-in-the-reputation-table-where-did-the-number-come-from-why-not-more-why-not-less)
 * [More Technical Questions](https://github.com/diodechain/wiki/wiki/FAQs#more-technical-questions)
-  * Is Diode a permissioned or permissionless blockchain?
-  * What is the difference between a full node, a light client, and a super light client?
+  * [Is Diode a permissioned or permissionless blockchain?](https://github.com/diodechain/wiki/wiki/FAQs#is-diode-a-permissioned-or-permissionless-blockchain)
+  * [What is the difference between a full node, a light client, and a super light client?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-the-difference-between-a-full-node-a-light-client-and-a-super-light-client)
   * So every DNS change is stored into the blockchain, forever?
   * If you can https/ssh Pi through the local network, why do you need Diode network?
   * Why did you want to design edgeRPC? Why not gRPC or JsonRPC?
@@ -118,15 +118,6 @@ A smart contract is a computer program, and smart contracts store data. The logi
 ## What does a Diode’s fleet contract do?
 What a Diode’s fleet contract does is it manages the whitelist of idendities (public keys) of clients who can communicate with each other. It provides a number of functions to facilitate secure communications, including client registration, client deregistration, protected or private connections, and other functions.
 
-## Is Diode a permissioned or permissionless blockchain?
-Diode is a permissionless, decentralized public blockchain which requires minimal computational power to join.
-
-## What is the difference between a full node, a light client, and a super light client?
-In the Ethereum network, you have the option of running various types of nodes: full nodes, light clients, super-light clients. One of the key differences between a full node, a light client, and a super light client concerns the size of required storage to operate. For a full node, it requires hundreds of gigabytes of storage to operate (think more than 100GB). For a light client, it commonly requires less storage size (think a few gigabytes) to operate. For a super-light client, it only takes less than 100KB of storage to operate.
-
-Full nodes are typically run on servers in data-centers; they are commonly used for mining purposes. Light clients require less storage, but also offer less functionality as compared to running a full node. Light clients only need to download the block headers of the blockchain, and are designed for desktop and mobile wallet applications. The amount of data they have to store is much smaller, but still grows at the same pace as the blockchain itself.
-
-Super light clients such as Diode’s BlockQuick require even less storage than light clients. Super light clients do not need to download every single block header for validation, and are designed for resource-constrained devices. As a result, super light clients can’t be used to monitor the blockchain in real time; instead, they read data periodically.
 
 # BlockQuick
 ## What is BlockQuick?
@@ -156,6 +147,17 @@ Pro Big
 - Variability vs Stability
 
 # More Technical Questions
+
+## Is Diode a permissioned or permissionless blockchain?
+Diode is a permissionless, decentralized public blockchain which requires minimal computational power to join.
+
+## What is the difference between a full node, a light client, and a super light client?
+In the Ethereum network, you have the option of running various types of nodes: full nodes, light clients, super-light clients. One of the key differences between a full node, a light client, and a super light client concerns the size of required storage to operate. For a full node, it requires hundreds of gigabytes of storage to operate (think more than 100GB). For a light client, it commonly requires less storage size (think a few gigabytes) to operate. For a super-light client, it only takes less than 100KB of storage to operate.
+
+Full nodes are typically run on servers in data-centers; they are commonly used for mining purposes. Light clients require less storage, but also offer less functionality as compared to running a full node. Light clients only need to download the block headers of the blockchain, and are designed for desktop and mobile wallet applications. The amount of data they have to store is much smaller, but still grows at the same pace as the blockchain itself.
+
+Super light clients such as Diode’s BlockQuick require even less storage than light clients. Super light clients do not need to download every single block header for validation, and are designed for resource-constrained devices. As a result, super light clients can’t be used to monitor the blockchain in real time; instead, they read data periodically.
+
 ## So every DNS change is stored into the blockchain, forever?
 The question came from some comments from [Hacker News](https://news.ycombinator.com/item?id=20764104#20764865): “So every DNS change is stored into the blockchain, forever? Will you have to download terabytes and terabytes of the blockchain in order to serve as a node? Why is that kind of audit history necessary?”
 
