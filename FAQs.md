@@ -7,10 +7,9 @@
   * [Is Diode something similar to IPFS?](https://github.com/diodechain/wiki/wiki/FAQs#is-diode-something-similar-to-ipfs)
 
 * [Applications](https://github.com/diodechain/wiki/wiki/FAQs#applications)
-  * What are some of the interesting applications that can be created on Diode?
+  * [What are some of the applications that can be created on Diode?](https://github.com/diodechain/wiki/wiki/FAQs#what-are-some-of-the-applications-that-can-be-created-on-diode)
   * How to publish a local webserver to Web3 with Diode?
   * Would it be something that runs on the router or on the person’s computer in the future?
-  * Is it possible to perform real-time video streaming with Raspberry Pi with Diode?
 * [Business Values](https://github.com/diodechain/wiki/wiki/FAQs#business-values)
   * Is it really necessary to do it with blockchain technology?
   * How to persuade business leaders to assess the potential of Diode blockchain for their businesses?
@@ -54,7 +53,7 @@ IPFS and Diode are both needed for a decentralized web3. IPFS is a distributed f
 # Applications
 
 
-## What are some of the interesting applications that can be created on Diode?
+## What are some of the applications that can be created on Diode?
 You can build all kinds of Web3 applications on Diode. Take agriculture projects for example. There are lots of things you can do with agriculture. The most straightforward application would be monitoring connected devices over the Diode network. So, if you setup greenhouse monitoring on your Pi, then you can use the Diode network to monitor and control your device securely anywhere in the world. You can even use the Diode gateway at “yourname” .diode.link to showcase your solution to everybody, without needing a server.
 
 Here are more examples for inspiration:
