@@ -12,18 +12,18 @@
   * [Would it be something that runs on the router or on the person’s computer in the future?](https://github.com/diodechain/wiki/wiki/FAQs#would-it-be-something-that-runs-on-the-router-or-on-the-persons-computer-in-the-future)
 * [Business Values](https://github.com/diodechain/wiki/wiki/FAQs#business-values)
   * [Is it really necessary to do it with blockchain technology?](https://github.com/diodechain/wiki/wiki/FAQs#is-it-really-necessary-to-do-it-with-blockchain-technology)
-  * How to persuade business leaders to assess the potential of Diode blockchain for their businesses?
-  * How are we different from other existing blockchain protocols in the Web3 ecosystem?
-  * How can Diode compete with IOTA?
+  * [How to persuade business leaders to assess the potential of Diode blockchain for their businesses?](https://github.com/diodechain/wiki/wiki/FAQs#how-to-persuade-business-leaders-to-assess-the-potential-of-diode-blockchain-for-their-businesses)
+  * [How are we different from other existing blockchain protocols in the Web3 ecosystem?](https://github.com/diodechain/wiki/wiki/FAQs#how-are-we-different-from-other-existing-blockchain-protocols-in-the-web3-ecosystem)
+  * [How can Diode compete with IOTA?](https://github.com/diodechain/wiki/wiki/FAQs#how-can-diode-compete-with-iota)
 * [Fleet Contracts](https://github.com/diodechain/wiki/wiki/FAQs#fleet-contracts)
   * [What is a fleet contract?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-a-fleet-contract)
   * [What does a Diode’s fleet contract do?](https://github.com/diodechain/wiki/wiki/FAQs#what-does-a-diodes-fleet-contract-do)
   
 * [BlockQuick](https://github.com/diodechain/wiki/wiki/FAQs#blockquick)
-  * What is BlockQuick?
-  * What is BlockQuick Reputation Table?
-  * If BlockQuick Consensus Reputation Table wants to keep the whole history of blockchain, wouldn’t it make the IoT device slower?
-  * How did BlockQuick decide to use 100 last blocks in the reputation table? Where did the number come from? Why not more, why not less?
+  * [What is BlockQuick?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-blockquick)
+  * [What is BlockQuick Reputation Table?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-blockquick-reputation-table)
+  * [If BlockQuick Consensus Reputation Table wants to keep the whole history of blockchain, wouldn’t it make the IoT device slower?](https://github.com/diodechain/wiki/wiki/FAQs#if-blockchain-consensus-reputation-table-wants-to-keep-the-whole-history-of-blockchain-wouldnt-it-make-the-iot-device-slower)
+  * [How did BlockQuick decide to use 100 last blocks in the reputation table? Where did the number come from? Why not more, why not less?](https://github.com/diodechain/wiki/wiki/FAQs#how-did-blockquick-decide-to-use-100-last-blocks-in-the-reputation-table-where-did-the-number-come-from-why-not-more-why-not-less)
 * [More Technical Questions](https://github.com/diodechain/wiki/wiki/FAQs#more-technical-questions)
   * Is Diode a permissioned or permissionless blockchain?
   * What is the difference between a full node, a light client, and a super light client?
