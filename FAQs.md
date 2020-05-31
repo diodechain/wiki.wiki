@@ -9,7 +9,7 @@
 * [Applications](https://github.com/diodechain/wiki/wiki/FAQs#applications)
   * [What are some of the applications that can be created on Diode?](https://github.com/diodechain/wiki/wiki/FAQs#what-are-some-of-the-applications-that-can-be-created-on-diode)
   * [How to publish a local webserver to Web3 with Diode?](https://github.com/diodechain/wiki/wiki/FAQs#how-to-publish-a-local-webserver-to-web3-with-diode)
-  * Would it be something that runs on the router or on the person’s computer in the future?
+  * [Would it be something that runs on the router or on the person’s computer in the future?](https://github.com/diodechain/wiki/wiki/FAQs#would-it-be-something-that-runs-on-the-router-or-on-the-persons-computer-in-the-future?)
 * [Business Values](https://github.com/diodechain/wiki/wiki/FAQs#business-values)
   * Is it really necessary to do it with blockchain technology?
   * How to persuade business leaders to assess the potential of Diode blockchain for their businesses?
@@ -76,7 +76,7 @@ Diode is a new decentralized Internet for connected devices, also known as the W
 - As an independent journalist or a free speech activist, you can broadcast your video streams through the Web3 uninterruptible to your audience no matter what country on the planet.
 
 ## How to publish a local webserver to Web3 with Diode?
-Once you’ve got Diode client up and running, you can publish your local port to the Diode network. In your terminal window, type: diode publish -public [local port]:80 This binds your local port to a Diode port. We are publishing as “public” so anyone can view it (can also use “protected” or “private”). You can also register your Blockchain Name System (BNS) custom domain using a command line. Use this command to register your Blockchain Name System (BNS) custom domain: diode bns -register [name]=[address] When you’ve published your local port to the Diode network, you can demo your website using diode.link url.
+Once you’ve got Diode client up and running, you can publish your local port to the Diode network. In your terminal window, type: diode publish -public [local port]:80 This binds your local port to a Diode port. We are publishing as “public” so anyone can view it (can also use “protected” or “private”). You can also use this command to register your Blockchain Name System (BNS) custom domain: diode bns -register [name]=[address] When you’ve published your local port to the Diode network, you can demo your website using diode.link url.
 
 ## Would it be something that runs on the router or on the person’s computer in the future?
 Absolutely, it could be routers in the future. In fact, that is one of our use cases that we are currently developing.
