@@ -27,8 +27,8 @@
 * [More Technical Questions](https://github.com/diodechain/wiki/wiki/FAQs#more-technical-questions)
   * [Is Diode a permissioned or permissionless blockchain?](https://github.com/diodechain/wiki/wiki/FAQs#is-diode-a-permissioned-or-permissionless-blockchain)
   * [What is the difference between a full node, a light client, and a super light client?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-the-difference-between-a-full-node-a-light-client-and-a-super-light-client)
-  * So every DNS change is stored into the blockchain, forever?
-  * If you can https/ssh Pi through the local network, why do you need Diode network?
+  * [So every DNS change is stored into the blockchain, forever?](https://github.com/diodechain/wiki/wiki/FAQs#so-every-dns-change-is-stored-into-the-blockchain-forever)
+  * [If you can https/ssh Pi through the local network, why do you need Diode network?](https://github.com/diodechain/wiki/wiki/FAQs#if-you-can-httpsssh-pi-through-the-local-network-why-do-you-need-diode-network)
   * Why did you want to design edgeRPC? Why not gRPC or JsonRPC?
   * Did you experience any “inconsistency issues” when using OpenSSL?
   * How are you using websocket?
