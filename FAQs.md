@@ -22,7 +22,7 @@
 * [BlockQuick](https://github.com/diodechain/wiki/wiki/FAQs#blockquick)
   * [What is BlockQuick?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-blockquick)
   * [What is BlockQuick Reputation Table?](https://github.com/diodechain/wiki/wiki/FAQs#what-is-blockquick-reputation-table)
-  * [If BlockQuick Consensus Reputation Table wants to keep the whole history of blockchain, wouldn’t it make the IoT device slower?](https://github.com/diodechain/wiki/wiki/FAQs#if-blockchain-consensus-reputation-table-wants-to-keep-the-whole-history-of-blockchain-wouldnt-it-make-the-iot-device-slower)
+  * [If BlockQuick Consensus Reputation Table wants to keep the whole history of blockchain, wouldn’t it make the IoT device slower?](https://github.com/diodechain/wiki/wiki/FAQs#if-blockquick-consensus-reputation-table-wants-to-keep-the-whole-history-of-blockchain-wouldnt-it-make-the-iot-device-slower)
   * [How did BlockQuick decide to use 100 last blocks in the reputation table? Where did the number come from? Why not more, why not less?](https://github.com/diodechain/wiki/wiki/FAQs#how-did-blockquick-decide-to-use-100-last-blocks-in-the-reputation-table-where-did-the-number-come-from-why-not-more-why-not-less)
 * [More Technical Questions](https://github.com/diodechain/wiki/wiki/FAQs#more-technical-questions)
   * Is Diode a permissioned or permissionless blockchain?
