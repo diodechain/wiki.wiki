@@ -111,12 +111,12 @@ And one new problem: The old algorithm didn’t scale decentralized; it was cent
 
 # Fleet Contracts
 ## What is a fleet contract?
-A fleet contract is a smart contract that stores the identidies of clients (public keys) that have permissions to communicate. What is a smart contract? When we talk about smart contracts, we are not referring to legally binding contracts. A fleet contract is a smart contract; a smart contract is essentailly a set of instructions written in computer code that is stored on a blockchain.
+A fleet contract is a smart contract that stores the identities of clients (public keys) that have permissions to communicate. What is a smart contract? When we talk about smart contracts, we are not referring to legally binding contracts. A fleet contract is a smart contract; a smart contract is essentially a set of instructions written in computer code that is stored on a blockchain.
 
 A smart contract is a computer program, and smart contracts store data. The logic of smart contract is enforced by the full nodes involved; the data is kept by the full nodes. So in our context, this means that the full nodes running on Diode blockchain are storing all the data.
 
 ## What does a Diode’s fleet contract do?
-What a Diode’s fleet contract does is it manages the whitelist of idendities (public keys) of clients who can communicate with each other. It provides a number of functions to facilitate secure communications, including client registration, client deregistration, protected or private connections, and other functions.
+What a Diode’s fleet contract does is it manages the whitelist of identities (public keys) of clients who can communicate with each other. It provides a number of functions to facilitate secure communications, including client registration, client deregistration, protected or private connections, and other functions.
 
 
 # BlockQuick
