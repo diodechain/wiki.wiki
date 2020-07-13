@@ -10,6 +10,7 @@
   * [What are some of the applications that can be created on Diode?](https://github.com/diodechain/wiki/wiki/FAQs#what-are-some-of-the-applications-that-can-be-created-on-diode)
   * [How to publish a local webserver to Web3 with Diode?](https://github.com/diodechain/wiki/wiki/FAQs#how-to-publish-a-local-webserver-to-web3-with-diode)
   * [Would it be something that runs on the router or on the person’s computer in the future?](https://github.com/diodechain/wiki/wiki/FAQs#would-it-be-something-that-runs-on-the-router-or-on-the-persons-computer-in-the-future)
+  * [Is the video streaming content stored on Diode’s blockchain network?](https://github.com/diodechain/wiki/wiki/FAQs#is-the-video-streaming-content-stored-on-diodes-blockchain-network)
 * [Business Values](https://github.com/diodechain/wiki/wiki/FAQs#business-values)
   * [Is it really necessary to do it with blockchain technology?](https://github.com/diodechain/wiki/wiki/FAQs#is-it-really-necessary-to-do-it-with-blockchain-technology)
   * [How to persuade business leaders to assess the potential of Diode blockchain for their businesses?](https://github.com/diodechain/wiki/wiki/FAQs#how-to-persuade-business-leaders-to-assess-the-potential-of-diode-blockchain-for-their-businesses)
@@ -81,6 +82,9 @@ Once you’ve got Diode client up and running, you can publish your local port t
 
 ## Would it be something that runs on the router or on the person’s computer in the future?
 Absolutely, it could be routers in the future. In fact, that is one of our use cases that we are currently developing.
+
+## Is the video streaming content stored on Diode’s blockchain network?
+No, the Diode network is a p2p relay network which transmits the streaming content. In the Pi video example, we were using a shared port to broadcast the video data live to all participants. The blockchain miners help duplicating the content and sending it to as many receivers as needed. So the Raspberry Pi only needs to stream to one client, but the video can be sent to thousands of viewers at the same time.
 
 # Business Values
 ## Is it really necessary to do it with blockchain technology?
