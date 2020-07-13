@@ -193,7 +193,7 @@ C/C++: https://blog.kitware.com/cross-compiling-for-raspberry-pi/
 Go: https://www.thepolyglotdeveloper.com/2017/04/cross-compiling-golang-applications-raspberry-pi/
 Rust: https://dev.to/h_ajsf/cross-compiling-rust-for-raspberry-pi-4iai
 
-## One common way to do Raspberry Pi’s video streaming via TCP is to use the “raspivid” command. How is Diode different from this commonly used command?
+## How is Diode different from Raspberry Pi's “raspivid” command commonly used when performing video streaming via TCP?
 Diode adds to the “raspivid” command three superpowers:
 1) Global reachability under any http://<name>.diode.link domain 
 2) Broadcast to hundreds or thousands of video watchers
