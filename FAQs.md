@@ -35,6 +35,7 @@
   * [How are you using websocket?](https://github.com/diodechain/wiki/wiki/FAQs#how-are-you-using-websocket)
   * [If you are using OpenSSL, does it mean you are using a CGo compiler?](https://github.com/diodechain/wiki/wiki/FAQs#if-you-are-using-openssl-does-it-mean-you-are-using-a-cgo-compiler)
   * [How to compile binary files on a Raspberry Pi in a more efficient way?](https://github.com/diodechain/wiki/wiki/FAQs#how-to-compile-binary-files-on-a-raspberry-pi-in-a-more-efficient-way)
+  * [How is Diode different from Raspberry Pi's “raspivid” command commonly used when performing video streaming via TCP?](https://github.com/diodechain/wiki/wiki/FAQs#how-is-diode-different-from-raspberry-pis-raspivid-command-commonly-used-when-performing-video-streaming-via-tcp)
 
 # Introduction
 ## What is Diode?
