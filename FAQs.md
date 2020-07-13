@@ -181,3 +181,9 @@ The default Go client has a built-in capability to convert any binary TCP socket
 
 ## If you are using OpenSSL, does it mean you are using a CGo compiler?
 Yes, we use CGo to call C functions.
+
+## How to compile binary files on a Raspberry Pi in a more efficient way?
+Cross-Compiling is a common way to compile binaries on your machine and copy them to the Pi. There are tutorials for different languages:
+C/C++:https://blog.kitware.com/cross-compiling-for-raspberry-pi/
+Go: https://www.thepolyglotdeveloper.com/2017/04/cross-compiling-golang-applications-raspberry-pi/
+Rust: https://dev.to/h_ajsf/cross-compiling-rust-for-raspberry-pi-4iai
