@@ -33,6 +33,7 @@
   * [Did you experience any “inconsistency issues” when using OpenSSL?](https://github.com/diodechain/wiki/wiki/FAQs#did-you-experience-any-inconsistency-issues-when-using-openssl)
   * [How are you using websocket?](https://github.com/diodechain/wiki/wiki/FAQs#how-are-you-using-websocket)
   * [If you are using OpenSSL, does it mean you are using a CGo compiler?](https://github.com/diodechain/wiki/wiki/FAQs#if-you-are-using-openssl-does-it-mean-you-are-using-a-cgo-compiler)
+  * [How to compile binary files on a Raspberry Pi in a more efficient way?](https://github.com/diodechain/wiki/wiki/FAQs#how-to-compile-binary-files-on-a-raspberry-pi-in-a-more-efficient-way)
 
 # Introduction
 ## What is Diode?
@@ -184,6 +185,6 @@ Yes, we use CGo to call C functions.
 
 ## How to compile binary files on a Raspberry Pi in a more efficient way?
 Cross-Compiling is a common way to compile binaries on your machine and copy them to the Pi. There are tutorials for different languages:
-C/C++:https://blog.kitware.com/cross-compiling-for-raspberry-pi/
+C/C++: https://blog.kitware.com/cross-compiling-for-raspberry-pi/
 Go: https://www.thepolyglotdeveloper.com/2017/04/cross-compiling-golang-applications-raspberry-pi/
 Rust: https://dev.to/h_ajsf/cross-compiling-rust-for-raspberry-pi-4iai
